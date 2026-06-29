@@ -1,0 +1,1307 @@
+canonical_identifier: bkk:krp/KR3ef036/v1
+canonical_location: https://kanripo.org/bkk/KR3ef036/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 重訂通俗傷寒論
+  identifiers:
+    krp: KR3ef036
+  tags:
+    kr-categories: KR3ef
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ef036.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ef036_000.yaml, hash: 'sha256:259532c3ecd9ec1eea3dc2dda7534b5d73fd673ba2aba81276050bd41534ae04'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ef036_000.markers.yaml, hash: 'sha256:77e66c269ee1f32760b61f69762f46bccbf7849dc29bc987e1e61dcb339d3bc9'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 1325
+  label: 後序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d3.h1s1
+    span:
+    - front
+    - 1325
+    - 1937
+  label: 前序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4.h1s1
+    span:
+    - body
+    - 0
+    - 24425
+  label: 第一章傷寒要義
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4d4
+    span:
+    - body
+    - 387
+    - 1134
+  label: 第一節六經形層
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4d5
+    span:
+    - body
+    - 1134
+    - 2385
+  label: 第二節六經病理
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4d6
+    span:
+    - body
+    - 2385
+    - 8811
+  label: 第三節六經病證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4d7
+    span:
+    - body
+    - 8811
+    - 11066
+  label: 第四節六經脈象
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4d8
+    span:
+    - body
+    - 11066
+    - 14006
+  label: 第五節六經舌苔
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4d9
+    span:
+    - body
+    - 14006
+    - 15687
+  label: 第六節六經治法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4d10
+    span:
+    - body
+    - 15687
+    - 16197
+  label: 第七節六經用藥法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4d11
+    span:
+    - body
+    - 16197
+    - 19052
+  label: 第八節六淫病用藥法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4.d11d4
+    span:
+    - body
+    - 16242
+    - 16488
+  label: 一風病藥
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4.d11d5
+    span:
+    - body
+    - 16488
+    - 16559
+  label: 二寒病藥
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4.d11d6
+    span:
+    - body
+    - 16559
+    - 17490
+  label: 三暑病藥
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4.d11d7
+    span:
+    - body
+    - 17490
+    - 17725
+  label: 四濕病藥
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4.d11d8
+    span:
+    - body
+    - 17725
+    - 18338
+  label: 五燥病藥
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4.d11d9
+    span:
+    - body
+    - 18338
+    - 19052
+  label: 六火病藥
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4d12
+    span:
+    - body
+    - 19052
+    - 19519
+  label: 第九節用藥配製法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d4d13
+    span:
+    - body
+    - 19519
+    - 24425
+  label: 第十節六經總訣
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d5.h1s1
+    span:
+    - body
+    - 24425
+    - 61235
+  label: 第二章六經方藥
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d5d12
+    span:
+    - body
+    - 25320
+    - 29589
+  label: 第一節發汗劑
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d5d13
+    span:
+    - body
+    - 29589
+    - 34561
+  label: 第二節和解劑
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d5d14
+    span:
+    - body
+    - 34561
+    - 41228
+  label: 第三節攻下劑
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d5d15
+    span:
+    - body
+    - 41228
+    - 45683
+  label: 第四節溫熱劑
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d5d16
+    span:
+    - body
+    - 45683
+    - 53632
+  label: 第五節清涼劑
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d5d17
+    span:
+    - body
+    - 53632
+    - 61235
+  label: 第六節滋補劑
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d6.h1s1
+    span:
+    - body
+    - 61235
+    - 63952
+  label: 第三章表裡寒熱
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d6d4
+    span:
+    - body
+    - 61338
+    - 61707
+  label: 第一節表寒證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d6d5
+    span:
+    - body
+    - 61707
+    - 61926
+  label: 第二節裡寒證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d6d6
+    span:
+    - body
+    - 61926
+    - 61981
+  label: 第三節表裡皆寒證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d6d7
+    span:
+    - body
+    - 61981
+    - 62090
+  label: 第四節表熱證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d6d8
+    span:
+    - body
+    - 62090
+    - 62673
+  label: 第五節裡熱證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d6d9
+    span:
+    - body
+    - 62673
+    - 62885
+  label: 第六節表裡皆熱證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d6d10
+    span:
+    - body
+    - 62885
+    - 62969
+  label: 第七節表寒裡熱證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d6d11
+    span:
+    - body
+    - 62969
+    - 63022
+  label: 第八節表熱裡寒證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d6d12
+    span:
+    - body
+    - 63022
+    - 63471
+  label: 第九節里真熱而表假寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d6d13
+    span:
+    - body
+    - 63471
+    - 63952
+  label: 第十節里真寒而表假熱
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d7.h1s1
+    span:
+    - body
+    - 63952
+    - 66571
+  label: 第四章氣血虛實
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d7d4
+    span:
+    - body
+    - 64360
+    - 64652
+  label: 第一節氣虛證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d7d5
+    span:
+    - body
+    - 64652
+    - 64880
+  label: 第二節氣實證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d7d6
+    span:
+    - body
+    - 64880
+    - 65050
+  label: 第三節血虛症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d7d7
+    span:
+    - body
+    - 65050
+    - 65363
+  label: 第四節血實證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d7d8
+    span:
+    - body
+    - 65363
+    - 65577
+  label: 第五節氣血皆虛證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d7d9
+    span:
+    - body
+    - 65577
+    - 65679
+  label: 第六節氣血皆實證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d7d10
+    span:
+    - body
+    - 65679
+    - 65840
+  label: 第七節氣虛血實證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d7d11
+    span:
+    - body
+    - 65840
+    - 65915
+  label: 第八節氣實血虛證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d7d12
+    span:
+    - body
+    - 65915
+    - 65943
+  label: 第九節氣真虛而血假實證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d7d13
+    span:
+    - body
+    - 65943
+    - 66571
+  label: 第十節血真實而氣假虛證
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d8.h1s1
+    span:
+    - body
+    - 66571
+    - 77979
+  label: 第五章傷寒診法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d8d6
+    span:
+    - body
+    - 67066
+    - 67808
+  label: 第一節觀兩目法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d8d7
+    span:
+    - body
+    - 67808
+    - 69106
+  label: 第二節看口齒法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d8d8
+    span:
+    - body
+    - 69106
+    - 71244
+  label: 第三節看舌苔法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d8d9
+    span:
+    - body
+    - 71244
+    - 73373
+  label: 第四節按胸腹
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d8d10
+    span:
+    - body
+    - 73373
+    - 73685
+  label: 第五節問口渴否
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d8d11
+    span:
+    - body
+    - 73685
+    - 74469
+  label: 第六節詢二便
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d8d12
+    span:
+    - body
+    - 74469
+    - 74758
+  label: 第七節查舊方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d8d13
+    span:
+    - body
+    - 74758
+    - 77979
+  label: 第八節察新久
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d9.h1s1
+    span:
+    - body
+    - 77979
+    - 99536
+  label: 第六章傷寒脈舌
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d9d6
+    span:
+    - body
+    - 78623
+    - 79585
+  label: 第一節診法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d9d7
+    span:
+    - body
+    - 79585
+    - 83540
+  label: 第二節崔真人四言脈訣
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d9d8
+    span:
+    - body
+    - 83540
+    - 85179
+  label: 第三節脈理新解
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d9d9
+    span:
+    - body
+    - 85179
+    - 87238
+  label: 第四節觀舌形
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d9d10
+    span:
+    - body
+    - 87238
+    - 90768
+  label: 第五節察舌色
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d9d11
+    span:
+    - body
+    - 90768
+    - 91412
+  label: 第六節辨舌質
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d9d12
+    span:
+    - body
+    - 91412
+    - 93200
+  label: 第七節心法提要
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d9d13
+    span:
+    - body
+    - 93200
+    - 99536
+  label: 第八節察舌辨症歌
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d10.h1s1
+    span:
+    - body
+    - 99536
+    - 113737
+  label: 第七章傷寒本證
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d10d4
+    span:
+    - body
+    - 99610
+    - 100582
+  label: 第一節小傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d10d5
+    span:
+    - body
+    - 100582
+    - 110855
+  label: 第二節大傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d10d6
+    span:
+    - body
+    - 110855
+    - 111341
+  label: 第三節兩感傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d10d7
+    span:
+    - body
+    - 111341
+    - 112154
+  label: 第四節伏氣傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d10d8
+    span:
+    - body
+    - 112154
+    - 113737
+  label: 第五節陰證傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11.h1s1
+    span:
+    - body
+    - 113737
+    - 174668
+  label: 第八章傷寒兼證
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d4
+    span:
+    - body
+    - 113811
+    - 115226
+  label: 第一節傷寒兼風
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d5
+    span:
+    - body
+    - 115226
+    - 117667
+  label: 第二節傷寒兼濕
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d6
+    span:
+    - body
+    - 117667
+    - 121876
+  label: 第三節傷寒兼痧
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d7
+    span:
+    - body
+    - 121876
+    - 129264
+  label: 第四節傷寒兼瘧
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d8
+    span:
+    - body
+    - 129264
+    - 129825
+  label: 第五節傷寒兼疫
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d9
+    span:
+    - body
+    - 129825
+    - 131362
+  label: 第六節風溫傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d10
+    span:
+    - body
+    - 131362
+    - 134167
+  label: 第七節風濕傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d11
+    span:
+    - body
+    - 134167
+    - 136473
+  label: 第八節濕溫傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d12
+    span:
+    - body
+    - 136473
+    - 139459
+  label: 第九節春溫傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d13
+    span:
+    - body
+    - 139459
+    - 142079
+  label: 第十節熱證傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d14
+    span:
+    - body
+    - 142079
+    - 143180
+  label: 第十一節暑濕傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d15
+    span:
+    - body
+    - 143180
+    - 146310
+  label: 第十二節伏暑傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d16
+    span:
+    - body
+    - 146310
+    - 152039
+  label: 第十三節秋燥傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d17
+    span:
+    - body
+    - 152039
+    - 153995
+  label: 第十四節冬溫傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d18
+    span:
+    - body
+    - 153995
+    - 156442
+  label: 第十五節大頭傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d19
+    span:
+    - body
+    - 156442
+    - 157855
+  label: 第十六節黃耳傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d20
+    span:
+    - body
+    - 157855
+    - 160483
+  label: 第十七節赤膈傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d21
+    span:
+    - body
+    - 160483
+    - 165212
+  label: 第十八節發癍傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d22
+    span:
+    - body
+    - 165212
+    - 170462
+  label: 第十九節發狂傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d23
+    span:
+    - body
+    - 170462
+    - 172189
+  label: 第二十節漏底傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d11d24
+    span:
+    - body
+    - 172189
+    - 174668
+  label: 第二十一節脫腳傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12.h1s1
+    span:
+    - body
+    - 174668
+    - 250274
+  label: 第九章傷寒夾證
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d4
+    span:
+    - body
+    - 174917
+    - 177313
+  label: 第一節夾食傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d5
+    span:
+    - body
+    - 177313
+    - 183698
+  label: 第二節夾痰傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d6
+    span:
+    - body
+    - 183698
+    - 185378
+  label: 第三節夾飲傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d7
+    span:
+    - body
+    - 185378
+    - 194514
+  label: 第四節夾血傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d8
+    span:
+    - body
+    - 194514
+    - 197890
+  label: 第五節夾陰傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d9
+    span:
+    - body
+    - 197890
+    - 201273
+  label: 第六節夾哮傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d10
+    span:
+    - body
+    - 201273
+    - 205303
+  label: 第七節夾痞傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d11
+    span:
+    - body
+    - 205303
+    - 212272
+  label: 第八節夾痛傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d12
+    span:
+    - body
+    - 212272
+    - 226667
+  label: 第九節夾脹傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d13
+    span:
+    - body
+    - 226667
+    - 230362
+  label: 第十節夾瀉傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d14
+    span:
+    - body
+    - 230362
+    - 233620
+  label: 第十一節夾痢傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d15
+    span:
+    - body
+    - 233620
+    - 236847
+  label: 第十二節夾疝傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d16
+    span:
+    - body
+    - 236847
+    - 241015
+  label: 第十三節夾癆傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d17
+    span:
+    - body
+    - 241015
+    - 246127
+  label: 第十四節臨經傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d18
+    span:
+    - body
+    - 246127
+    - 248601
+  label: 第十五節妊娠傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d12d19
+    span:
+    - body
+    - 248601
+    - 250274
+  label: 第十六節產後傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d13.h1s1
+    span:
+    - body
+    - 250274
+    - 273368
+  label: 第十章傷寒壞證
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d13d2
+    span:
+    - body
+    - 250281
+    - 260708
+  label: 第一節傷寒轉痙
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d13d3
+    span:
+    - body
+    - 260708
+    - 264744
+  label: 第二節傷寒轉厥
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d13d4
+    span:
+    - body
+    - 264744
+    - 268950
+  label: 第三節傷寒轉閉
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d13d5
+    span:
+    - body
+    - 268950
+    - 273368
+  label: 第四節傷寒轉脫
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d14.h1s1
+    span:
+    - body
+    - 273368
+    - 277691
+  label: 第十一章傷寒復證
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d14d2
+    span:
+    - body
+    - 273376
+    - 274318
+  label: 第一節傷寒勞復
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d14d3
+    span:
+    - body
+    - 274318
+    - 274899
+  label: 第二節傷寒食復
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d14d4
+    span:
+    - body
+    - 274899
+    - 276458
+  label: 第三節傷寒房復
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d14d5
+    span:
+    - body
+    - 276458
+    - 276726
+  label: 第四節傷寒感復
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d14d6
+    span:
+    - body
+    - 276726
+    - 277691
+  label: 第五節傷寒怒復
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d15.h1s1
+    span:
+    - body
+    - 277691
+    - 288527
+  label: 第十二章調理諸法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d15d2
+    span:
+    - body
+    - 277699
+    - 279452
+  label: 第一節病中調護法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d15d3
+    span:
+    - body
+    - 279452
+    - 283517
+  label: 第二節瘥後藥物調理法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d15d4
+    span:
+    - body
+    - 283517
+    - 284753
+  label: 第三節食物調理法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d15d5
+    span:
+    - body
+    - 284753
+    - 286204
+  label: 第四節氣候調理法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ef036_jc_000-d15d6
+    span:
+    - body
+    - 286204
+    - 288527
+  label: 第五節起居調理法
+  type: section
+  level: 2
+hash: sha256:2611c99d8ba4c897788d1e9d744b3540c1f8175bddc332a7ad062e5ee35f10f6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
