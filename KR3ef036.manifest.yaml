@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ef036/v1
 canonical_location: https://kanripo.org/bkk/KR3ef036/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 重訂通俗傷寒論
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ef036_000.yaml, hash: 'sha256:74a76efd26aeb0339253d519346eb06724540d723797c5a89fd5272cbe2fbeaa'}
+  - {seq: 0, filename: KR3ef036_000.yaml, hash: 'sha256:478d82767e0b2573094ca3496497175fed8902270ddd6f6ca572fc76bbb50174'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ef036_000.markers.yaml, hash: 'sha256:ca462f158ddbaf523b986d2278aa35663a481e117b0faa920f58072d3c9f2edc'}
+  - {seq: 0, role: markers, filename: assets/KR3ef036_000.markers.yaml, hash: 'sha256:36fe9e21df0b073978635c0f44d9f12db0d22b5ec65b485093ed13c45daf7247'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1301,4 +1301,7 @@ table_of_contents:
   label: 第五節起居調理法
   type: section
   level: 2
-hash: sha256:662f6dd10cd9d45b989528c6d58b40cd6855bbc1fa697e30e8dab8e4b4ce17b6
+hash: sha256:b429e532f561f1082c8883239062ad4576ba9cefeca025d23c0daffc5b065f58
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
