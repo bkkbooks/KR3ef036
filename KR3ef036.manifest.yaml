@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ef036_000.yaml, hash: 'sha256:478d82767e0b2573094ca3496497175fed8902270ddd6f6ca572fc76bbb50174'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ef036_000.markers.yaml, hash: 'sha256:36fe9e21df0b073978635c0f44d9f12db0d22b5ec65b485093ed13c45daf7247'}
+  - {seq: 0, role: markers, filename: assets/KR3ef036_000.markers.yaml, hash: 'sha256:1802cb2b77069b3bf89d65a8bc1a8e37d809735ffe2f8d2b6263e30fa9b944ef'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1301,7 +1301,7 @@ table_of_contents:
   label: 第五節起居調理法
   type: section
   level: 2
-hash: sha256:b429e532f561f1082c8883239062ad4576ba9cefeca025d23c0daffc5b065f58
+hash: sha256:f92cbe612663cc4c8ae4dcc139752254ff9a0d476437f779e1bb2dde91fb2572
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
